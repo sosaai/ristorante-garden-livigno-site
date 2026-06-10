@@ -1,0 +1,105 @@
+[
+  {
+    "name": "ristorante-desktop",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 1440,
+      "viewportWidth": 1440,
+      "nav": {
+        "width": 1220,
+        "height": 70,
+        "top": 14,
+        "bottom": 84
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navRadius": "8px",
+      "navBackdrop": "none",
+      "splitGridColumns": "298px 298px",
+      "dock": {
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "dockDisplay": "none",
+      "shortTargets": []
+    },
+    "menuState": null,
+    "consoleMessages": [
+      "pageerror: jQuery is not defined",
+      "pageerror: jQuery is not defined",
+      "pageerror: elementorModules is not defined",
+      "error: Framing 'https://meteo.provincia.bz.it/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://*.kontent.ai\". The request has been blocked.\n"
+    ]
+  },
+  {
+    "name": "ristorante-mobile",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "nav": {
+        "width": 370,
+        "height": 64,
+        "top": 10,
+        "bottom": 74
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navRadius": "8px",
+      "navBackdrop": "none",
+      "splitGridColumns": "168px 168px",
+      "dock": {
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "dockDisplay": "none",
+      "shortTargets": []
+    },
+    "menuState": {
+      "drawerHidden": false,
+      "expanded": "true",
+      "dockDisplay": "none"
+    },
+    "consoleMessages": [
+      "pageerror: jQuery is not defined",
+      "pageerror: jQuery is not defined",
+      "pageerror: elementorModules is not defined",
+      "error: Framing 'https://meteo.provincia.bz.it/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://*.kontent.ai\". The request has been blocked.\n"
+    ]
+  },
+  {
+    "name": "chi-siamo-mobile",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "nav": {
+        "width": 370,
+        "height": 64,
+        "top": 10,
+        "bottom": 74
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navRadius": "8px",
+      "navBackdrop": "none",
+      "splitGridColumns": "168px 168px",
+      "dock": {
+        "width": 370,
+        "height": 66,
+        "top": 824,
+        "bottom": 890
+      },
+      "dockDisplay": "grid",
+      "shortTargets": []
+    },
+    "menuState": null,
+    "consoleMessages": [
+      "pageerror: jQuery is not defined",
+      "pageerror: jQuery is not defined",
+      "pageerror: elementorModules is not defined",
+      "error: Framing 'https://meteo.provincia.bz.it/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://*.kontent.ai\". The request has been blocked.\n"
+    ]
+  }
+]

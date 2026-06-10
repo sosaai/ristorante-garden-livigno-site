@@ -1,0 +1,23 @@
+.elementor-kit-6{--e-global-color-primary:#D6C5A9;--e-global-color-secondary:#54595F;--e-global-color-text:#7A7A7A;--e-global-color-accent:#D6C5A9;--e-global-color-753fbd7:#E6DACE;--e-global-color-51f4ea0:#333333;--e-global-color-8c532f5:#FFFFFF;--e-global-color-8822a14:#00000000;--e-global-color-305f741:#E6E6E6;--e-global-color-b9723c6:#F9FAFB;--e-global-color-9419634:#F9F6F3;--e-global-color-226dca4:#F1EBE3;--e-global-color-e9677cd:#FFFFFF80;--e-global-color-9cf5d7f:#00000080;--e-global-typography-primary-font-family:"Geologica";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;--e-global-typography-aa136e6-font-family:"Ivy mode";--e-global-typography-aa136e6-font-size:104px;--e-global-typography-aa136e6-font-weight:600;--e-global-typography-aa136e6-text-transform:uppercase;--e-global-typography-8bb3176-font-family:"Ivy mode";--e-global-typography-8bb3176-font-size:70px;--e-global-typography-8bb3176-font-weight:600;--e-global-typography-8bb3176-text-transform:uppercase;--e-global-typography-52d53af-font-family:"Ivy mode";--e-global-typography-52d53af-font-size:60px;--e-global-typography-52d53af-text-transform:uppercase;--e-global-typography-d71378e-font-family:"Intervensi";--e-global-typography-d71378e-font-size:45px;--e-global-typography-d71378e-font-weight:600;--e-global-typography-d71378e-letter-spacing:2px;--e-global-typography-b1a313b-font-family:"Ivy mode";--e-global-typography-b1a313b-font-size:15px;--e-global-typography-b1a313b-font-weight:900;--e-global-typography-b1a313b-letter-spacing:1.1px;--e-global-typography-3441e7b-font-family:"Ivy mode";--e-global-typography-3441e7b-font-size:36px;--e-global-typography-3441e7b-font-weight:600;--e-global-typography-41255b9-font-family:"Ivy mode";--e-global-typography-41255b9-font-size:36px;--e-global-typography-41255b9-font-weight:400;--e-global-typography-ab63e99-font-family:"Roboto";--e-global-typography-ab63e99-font-size:14px;--e-global-typography-ab63e99-font-weight:400;}.elementor-kit-6 e-page-transition{background-color:#FFBC7D;}.elementor-kit-6 h1{font-family:"Alata", Sans-serif;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;--container-default-padding-top:0px;--container-default-padding-right:0px;--container-default-padding-bottom:0px;--container-default-padding-left:0px;}.elementor-widget:not(:last-child){--kit-widget-spacing:24px;}.elementor-element{--widgets-spacing:24px 24px;--widgets-spacing-row:24px;--widgets-spacing-column:24px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-kit-6{--e-global-typography-aa136e6-font-size:62.4px;--e-global-typography-8bb3176-font-size:42px;--e-global-typography-52d53af-font-size:36px;--e-global-typography-d71378e-font-size:31.5px;--e-global-typography-3441e7b-font-size:21.5px;--e-global-typography-41255b9-font-size:25.2px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-kit-6{--e-global-typography-aa136e6-font-size:37.44px;--e-global-typography-8bb3176-font-size:25.52px;--e-global-typography-52d53af-font-size:21.06px;--e-global-typography-41255b9-line-height:1em;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Ivy mode';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../../2025/08/ivy-mode-regular.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Ivy mode';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: ;
+}
+/* End Custom Fonts CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Intervensi';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../../2025/08/Intervensi-ZVVGK.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */

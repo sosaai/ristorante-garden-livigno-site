@@ -1,0 +1,109 @@
+/**
+ * Theme Name:     Ristorante Garden Theme
+ * Author:         Dolomites Web
+ * Template:       hello-elementor
+ * Text Domain:	   ristorante-garden-theme
+ * Description:    Ristorante Garden Theme
+ */
+
+.section-padding{
+	padding: 8% 4%!important;
+	margin-left: 80px!important;
+	width: calc(100% - 80px)!important;
+}
+.section-padding-s{
+	padding: 0% 4%!important;
+	margin-left: 80px!important;
+	width: calc(100% - 80px)!important;
+}
+
+.section-padding-nl{
+	padding: 8% 4% 8% 0!important;
+	margin-left: 80px!important;
+	width: calc(100% - 80px)!important;
+}
+.section-padding-om{
+	margin-left: 80px!important;
+	width: calc(100% - 80px)!important;
+}
+
+@media(max-width: 767px){
+	.section-padding{
+		padding: 48px 24px!important;
+		margin-left: 0!important;
+		width: 100%!important;
+	}
+
+	.section-padding-nl{
+		padding: 48px 24px 48px 0!important;
+		margin-left: 0!important;
+		width: 100%!important;
+	}
+	.section-padding-om{
+		margin-left: 0!important;
+		width: 100%!important;
+	}
+}
+
+.opacity-0{
+	opacity: 0;
+}
+
+
+.opacity-50{
+	opacity: 50%;
+}
+#inverno-video-btn:hover, #estate-video-btn:hover{
+	opacity: 100%;
+}
+
+.custom-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../../uploads/2025/08/3-scaled.png');
+    background-size: cover;
+    background-position: center;
+    transform: translate(6px, 6px);
+    transition: transform 0.2s ease-in-out;
+    z-index: -1;
+    border-radius: 3px;
+}
+.custom-btn-light::after{
+	background-image: url('../../uploads/2025/08/2-3-scaled.png');
+}
+.custom-btn::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    transform: translate(6px, 6px);
+    transition: transform 0.2s ease-in-out;
+    z-index: -2;
+    border-radius: 3px;
+}
+.custom-btn-light::before{
+	background: white;
+}
+.custom-btn{
+    width: fit-content;
+    position: relative;
+    z-index: 1;
+}
+.custom-btn:hover::after, .custom-btn:hover::before{
+    transform: translate(0, 0);
+}
+
+.img-hover-effect{
+	overflow: hidden;
+}
+.img-hover-effect img{
+	transition: transform .7s ease-in-out;
+}
+.img-hover-effect:hover img{
+	transform: scale(1.2);
+}

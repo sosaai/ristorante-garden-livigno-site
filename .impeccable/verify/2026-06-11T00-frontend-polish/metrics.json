@@ -1,0 +1,1025 @@
+[
+  {
+    "viewport": "desktop",
+    "metrics": {
+      "viewport": {
+        "width": 1440,
+        "height": 1100
+      },
+      "scrollWidth": 1440,
+      "bodyClasses": "wp-singular page-template-default page page-id-1380 page-parent wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-ristorante-garden-theme hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-1380 elementor-page-1319 garden-rewrite",
+      "nav": {
+        "x": 110,
+        "y": 14,
+        "width": 1220,
+        "height": 70,
+        "top": 14,
+        "bottom": 84
+      },
+      "navBackground": "rgba(255, 250, 243, 0.78)",
+      "navBackdrop": "none",
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 760,
+        "top": 0,
+        "bottom": 760
+      },
+      "h1Font": "\"Ivy mode\", Georgia, \"Times New Roman\", serif",
+      "h1Size": "69.6px",
+      "h1LineHeight": "66.816px",
+      "bodyFont": "Geologica, Arial, sans-serif",
+      "firstSectionBackground": "oklch(0.895 0.027 146)",
+      "firstCardBackground": "oklch(0.24 0.055 158)",
+      "firstCardRadius": "8px",
+      "dock": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "dockDisplay": "none",
+      "drawer": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "drawerHidden": true,
+      "touchTargets": [
+        {
+          "text": "",
+          "rect": {
+            "x": 119,
+            "y": 23,
+            "width": 180,
+            "height": 52,
+            "top": 23,
+            "bottom": 75
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 473,
+            "y": 27,
+            "width": 59,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 534,
+            "y": 27,
+            "width": 88,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 623,
+            "y": 27,
+            "width": 64,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 690,
+            "y": 27,
+            "width": 83,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 774,
+            "y": 27,
+            "width": 75,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 851,
+            "y": 27,
+            "width": 93,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 946,
+            "y": 27,
+            "width": 74,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Prenota tavolo",
+          "rect": {
+            "x": 1194,
+            "y": 27,
+            "width": 127,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "shortTargets": [
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Prenota tavolo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Prenota",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chiama",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        }
+      ]
+    },
+    "openMenu": null,
+    "consoleMessages": [
+      "pageerror: jQuery is not defined",
+      "pageerror: jQuery is not defined",
+      "pageerror: elementorModules is not defined",
+      "error: Framing 'https://meteo.provincia.bz.it/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://*.kontent.ai\". The request has been blocked.\n"
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "metrics": {
+      "viewport": {
+        "width": 900,
+        "height": 1100
+      },
+      "scrollWidth": 900,
+      "bodyClasses": "wp-singular page-template-default page page-id-1380 page-parent wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-ristorante-garden-theme hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-1380 elementor-page-1319 garden-rewrite",
+      "nav": {
+        "x": 10,
+        "y": 10,
+        "width": 880,
+        "height": 84,
+        "top": 10,
+        "bottom": 94
+      },
+      "navBackground": "rgba(255, 250, 243, 0.78)",
+      "navBackdrop": "none",
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 900,
+        "height": 738,
+        "top": 0,
+        "bottom": 738
+      },
+      "h1Font": "\"Ivy mode\", Georgia, \"Times New Roman\", serif",
+      "h1Size": "55.2px",
+      "h1LineHeight": "55.2px",
+      "bodyFont": "Geologica, Arial, sans-serif",
+      "firstSectionBackground": "oklch(0.895 0.027 146)",
+      "firstCardBackground": "oklch(0.24 0.055 158)",
+      "firstCardRadius": "8px",
+      "dock": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "dockDisplay": "none",
+      "drawer": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "drawerHidden": true,
+      "touchTargets": [
+        {
+          "text": "",
+          "rect": {
+            "x": 21,
+            "y": 21,
+            "width": 136,
+            "height": 62,
+            "top": 21,
+            "bottom": 83
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Apri menu",
+          "rect": {
+            "x": 835,
+            "y": 30,
+            "width": 44,
+            "height": 44,
+            "top": 30,
+            "bottom": 74
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        }
+      ],
+      "shortTargets": [
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Prenota",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chiama",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        }
+      ]
+    },
+    "openMenu": null,
+    "consoleMessages": [
+      "pageerror: jQuery is not defined",
+      "pageerror: jQuery is not defined",
+      "pageerror: elementorModules is not defined",
+      "error: Framing 'https://meteo.provincia.bz.it/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://*.kontent.ai\". The request has been blocked.\n"
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "metrics": {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "scrollWidth": 390,
+      "bodyClasses": "wp-singular page-template-default page page-id-1380 page-parent wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-ristorante-garden-theme hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-1380 elementor-page-1319 garden-rewrite garden-nav-open",
+      "nav": {
+        "x": 10,
+        "y": 10,
+        "width": 370,
+        "height": 78,
+        "top": 10,
+        "bottom": 88
+      },
+      "navBackground": "rgba(255, 250, 243, 0.78)",
+      "navBackdrop": "none",
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 775,
+        "top": 0,
+        "bottom": 775
+      },
+      "h1Font": "\"Ivy mode\", Georgia, \"Times New Roman\", serif",
+      "h1Size": "34.88px",
+      "h1LineHeight": "35.9264px",
+      "bodyFont": "Geologica, Arial, sans-serif",
+      "firstSectionBackground": "oklch(0.895 0.027 146)",
+      "firstCardBackground": "oklch(0.24 0.055 158)",
+      "firstCardRadius": "8px",
+      "dock": {
+        "x": 10,
+        "y": 824,
+        "width": 370,
+        "height": 66,
+        "top": 824,
+        "bottom": 890
+      },
+      "dockDisplay": "grid",
+      "drawer": {
+        "x": 11,
+        "y": 97,
+        "width": 368,
+        "height": 380,
+        "top": 97,
+        "bottom": 477
+      },
+      "drawerHidden": false,
+      "touchTargets": [
+        {
+          "text": "",
+          "rect": {
+            "x": 20,
+            "y": 20,
+            "width": 122,
+            "height": 58,
+            "top": 20,
+            "bottom": 78
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chiudi menu",
+          "rect": {
+            "x": 326,
+            "y": 27,
+            "width": 44,
+            "height": 44,
+            "top": 27,
+            "bottom": 71
+          }
+        },
+        {
+          "text": "Home",
+          "rect": {
+            "x": 22,
+            "y": 108,
+            "width": 346,
+            "height": 46,
+            "top": 108,
+            "bottom": 154
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 22,
+            "y": 160,
+            "width": 346,
+            "height": 46,
+            "top": 160,
+            "bottom": 206
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 22,
+            "y": 212,
+            "width": 346,
+            "height": 46,
+            "top": 212,
+            "bottom": 258
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 22,
+            "y": 264,
+            "width": 346,
+            "height": 46,
+            "top": 264,
+            "bottom": 310
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 22,
+            "y": 316,
+            "width": 346,
+            "height": 46,
+            "top": 316,
+            "bottom": 362
+          }
+        }
+      ],
+      "shortTargets": [
+        {
+          "text": "Home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Ristorante",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Cucina",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Chi siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Info utili",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Dove siamo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        },
+        {
+          "text": "Contatti",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "bottom": 0
+          }
+        }
+      ]
+    },
+    "openMenu": {
+      "drawerHidden": false,
+      "expanded": "true"
+    },
+    "consoleMessages": [
+      "pageerror: jQuery is not defined",
+      "pageerror: jQuery is not defined",
+      "pageerror: elementorModules is not defined",
+      "error: Framing 'https://meteo.provincia.bz.it/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://*.kontent.ai\". The request has been blocked.\n"
+    ]
+  }
+]

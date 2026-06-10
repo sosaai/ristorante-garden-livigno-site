@@ -1,0 +1,86 @@
+[
+  {
+    "name": "ristorante-desktop",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 1440,
+      "viewportWidth": 1440,
+      "nav": {
+        "width": 1220,
+        "height": 70,
+        "top": 14,
+        "bottom": 84
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navBackdrop": "none",
+      "splitGridColumns": "298px 298px",
+      "dockDisplay": "none",
+      "drawerHidden": true,
+      "menuExpanded": "false",
+      "shortTargets": 0
+    }
+  },
+  {
+    "name": "ristorante-mobile",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "nav": {
+        "width": 370,
+        "height": 64,
+        "top": 10,
+        "bottom": 74
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navBackdrop": "none",
+      "splitGridColumns": "354px",
+      "dockDisplay": "grid",
+      "drawerHidden": true,
+      "menuExpanded": "false",
+      "shortTargets": 0
+    }
+  },
+  {
+    "name": "ristorante-mobile-menu-open",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "nav": {
+        "width": 370,
+        "height": 64,
+        "top": 10,
+        "bottom": 74
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navBackdrop": "none",
+      "splitGridColumns": "354px",
+      "dockDisplay": "none",
+      "drawerHidden": false,
+      "menuExpanded": "true",
+      "shortTargets": 0
+    }
+  },
+  {
+    "name": "chi-siamo-mobile",
+    "issues": [],
+    "metrics": {
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "nav": {
+        "width": 370,
+        "height": 64,
+        "top": 10,
+        "bottom": 74
+      },
+      "navBackground": "oklch(0.24 0.055 158)",
+      "navBackdrop": "none",
+      "splitGridColumns": "354px",
+      "dockDisplay": "grid",
+      "drawerHidden": true,
+      "menuExpanded": "false",
+      "shortTargets": 0
+    }
+  }
+]

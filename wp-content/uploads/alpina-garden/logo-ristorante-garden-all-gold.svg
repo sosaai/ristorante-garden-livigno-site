@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2863" height="1602" viewBox="0 0 2863 1602" role="img" aria-labelledby="title desc">
+  <title id="title">Ristorante Garden Livigno logo</title>
+  <desc id="desc">Premium alpine restaurant logo in gold with cloche, leaf detail, and serif lettering.</desc>
+  <defs>
+    <style>
+      .gold {
+        fill: #e6bf22;
+      }
+      .line {
+        fill: none;
+        stroke: #e6bf22;
+        stroke-width: 42;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .fine {
+        fill: none;
+        stroke: #e6bf22;
+        stroke-width: 25;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .word {
+        fill: #e6bf22;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 700;
+        text-anchor: middle;
+      }
+      .small {
+        fill: #e6bf22;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 600;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <g aria-hidden="true">
+    <path class="line" d="M703 531 C760 340 1004 235 1432 235 C1859 235 2103 340 2160 531"/>
+    <line class="line" x1="610" y1="558" x2="2253" y2="558"/>
+    <path class="fine" d="M786 637 H2077"/>
+    <path class="gold" d="M1381 194 C1381 164 1404 141 1432 141 C1460 141 1483 164 1483 194 C1483 222 1460 246 1432 246 C1404 246 1381 222 1381 194 Z"/>
+    <path class="gold" d="M1512 167 C1572 110 1654 93 1747 119 C1687 190 1604 215 1512 167 Z"/>
+    <path class="fine" d="M1514 167 C1596 156 1666 139 1747 119"/>
+    <path class="fine" d="M1178 531 C1228 437 1317 390 1432 390 C1546 390 1636 437 1685 531"/>
+  </g>
+
+  <text class="word" x="1431.5" y="835" font-size="212" letter-spacing="12">RISTORANTE</text>
+
+  <g aria-hidden="true">
+    <line class="fine" x1="653" y1="960" x2="1105" y2="960"/>
+    <line class="fine" x1="1758" y1="960" x2="2210" y2="960"/>
+    <path class="gold" d="M1303 873 L1330 932 L1393 939 L1346 981 L1359 1044 L1303 1011 L1248 1044 L1261 981 L1214 939 L1277 932 Z"/>
+    <path class="gold" d="M1432 873 L1459 932 L1522 939 L1475 981 L1488 1044 L1432 1011 L1377 1044 L1390 981 L1343 939 L1406 932 Z"/>
+    <path class="gold" d="M1560 873 L1588 932 L1650 939 L1603 981 L1616 1044 L1560 1011 L1505 1044 L1518 981 L1471 939 L1534 932 Z"/>
+  </g>
+
+  <text class="word" x="1431.5" y="1275" font-size="330" letter-spacing="10">GARDEN</text>
+  <text class="small" x="1431.5" y="1454" font-size="88" letter-spacing="34">LIVIGNO</text>
+</svg>
